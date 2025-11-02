@@ -1,0 +1,1 @@
+﻿new UI(new Core(new Storage())).Start();
